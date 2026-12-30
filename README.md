@@ -8,11 +8,10 @@
 <img src="sec-sobre-mi.svg" alt="Sobre mí" width="100%">
 
 ```toml
-nombre   = "Kitsuki"
-hago     = ["apps Android", "páginas web"]
-me_gusta = ["programación", "diseño", "arte", "pixel art"]
-mascota  = "Kixki, la ovejita 🐑"
-estilo   = "Japón retro de los 90"
+nombre   = "Kitsuki Love mi nombre real es Sandy <3"
+hago     = ["apps Android" "páginas web"] (claude hazlo porfi)
+me_gusta = ["programación", "diseño", "arte", "cosas para ustedes"]
+mascota  = "Kixki, la ovejita planea dominar mis webs pero no podra🐑"
 ```
 
 <img src="sec-proyectos.svg" alt="Proyectos" width="100%">
